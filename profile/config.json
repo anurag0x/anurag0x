@@ -1,0 +1,167 @@
+{
+  "username": "anurag0x",
+  "name": "ANURAG",
+  "role": "Software engineer building backend systems for India's dairy farmers",
+  "location": "Gurugram, India",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "size": 1
+    }
+  },
+  "about": [
+    {
+      "message": "building real-time calls, chat and IVR campaigns at Animall",
+      "date": "today"
+    },
+    {
+      "message": "shipping AI-powered support features with the Claude API",
+      "date": "this week"
+    },
+    {
+      "message": "built an AI document pipeline: embeddings, Qdrant, RAG",
+      "date": "@ Kenpath"
+    },
+    {
+      "message": "scaled telehealth APIs to 10,000+ consultations a month",
+      "date": "@ Kapiva"
+    },
+    {
+      "message": "init: software developer, Masai School",
+      "date": "@ Masai"
+    }
+  ],
+  "stack": [
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Kafka",
+      "icon": "apachekafka"
+    },
+    {
+      "name": "Qdrant",
+      "icon": "qdrant"
+    },
+    {
+      "name": "Google Cloud",
+      "icon": "googlecloud"
+    },
+    {
+      "name": "Socket.IO",
+      "icon": "socketdotio"
+    },
+    {
+      "name": "Claude API",
+      "icon": "claude"
+    },
+    {
+      "name": "Langfuse",
+      "icon": "langfuse"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "anurag0x.github.io",
+      "link": "https://github.com/anurag0x/anurag0x.github.io",
+      "description": "My portfolio site, live at anurag0x.github.io.",
+      "language": "TypeScript",
+      "tags": [
+        "Portfolio",
+        "Web"
+      ]
+    },
+    {
+      "name": "hypergo",
+      "link": "https://github.com/anurag0x/hypergo",
+      "description": "A dynamic video player built with React, TypeScript, Tailwind CSS and Redux.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Tailwind",
+        "Redux"
+      ]
+    },
+    {
+      "name": "GraphqlApi",
+      "link": "https://github.com/anurag0x/GraphqlApi",
+      "description": "A GraphQL API server built with Node.js.",
+      "language": "JavaScript",
+      "tags": [
+        "GraphQL",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "task-todo-api",
+      "link": "https://github.com/anurag0x/task-todo-api",
+      "description": "A REST API for managing tasks and to-dos.",
+      "language": "JavaScript",
+      "tags": [
+        "REST",
+        "Express"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "icon": "globe",
+      "url": "https://anurag0x.github.io/"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/anurag0x"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/anuraagkushwah"
+    },
+    {
+      "label": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/anurag.kushwah.338211/about/"
+    }
+  ]
+}
