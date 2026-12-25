@@ -6,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="My stack: JavaScript, TypeScript, Python, Node.js, Express, React, PostgreSQL, MongoDB, Redis, Kafka, Qdrant, Google Cloud, Socket.IO, Claude API, Langfuse, Git" width="100%"></picture>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 488 commits, 0 PRs, 0 issues, 6 stars, 46 repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages I write" width="49%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 517 commits, 0 PRs, 0 issues, 6 stars, 46 repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages I write" width="49%"></picture></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution streak" width="100%"></picture>
 
